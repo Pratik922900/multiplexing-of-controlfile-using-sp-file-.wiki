@@ -80,4 +80,8 @@ then type coomand delete backup;
 <img width="808" height="228" alt="backup database" src="https://github.com/user-attachments/assets/1ba2abcb-1514-437b-a049-f8df83957456" />
 BACKUP TABLESPACE USER;
 <img width="1094" height="302" alt="backup tablespace users" src="https://github.com/user-attachments/assets/0be6c0b6-e68d-4ce8-96d0-d04aeac5a914" />
-you can take single user file backup also
+you can take single user file backup also 
+<img width="978" height="297" alt="backup incremental level 0 database" src="https://github.com/user-attachments/assets/616bd67c-3590-403c-9213-1bf18c1443c6" />
+
+<img width="758" height="272" alt="backup cumulative incremental level 1 database" src="https://github.com/user-attachments/assets/901429f0-0285-48dd-abe9-5d221d902e8c" />
+
