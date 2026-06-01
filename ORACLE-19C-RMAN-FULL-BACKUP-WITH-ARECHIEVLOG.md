@@ -18,5 +18,14 @@ in this archive lof=g mode should be on
 STEP 6.TAKE full database backup with archivelog 
 <img width="608" height="773" alt="bacjup with archievlog" src="https://github.com/user-attachments/assets/2ac1801a-73e1-40be-bdd6-58c518aafc8a" />
 
+SP FILE RESTORE 
+STEP 1. show patrameter spfile;
+<img width="727" height="147" alt="show parmeter" src="https://github.com/user-attachments/assets/94f8f991-4757-452f-8bf4-ad9fb264210d" />
+STEP 2. SHUTDOWN DATABASE
+<img width="228" height="105" alt="SHUTDOWN IMMMEDIATE" src="https://github.com/user-attachments/assets/a3774577-82a5-4392-96bc-d7dea6c6a35c" />
+STEP 3. startup failure dut to missing spfile /pfile
+<img width="392" height="177" alt="startup again" src="https://github.com/user-attachments/assets/c1f6c07b-be9d-49d4-a2d5-3c138e699e3c" />
+
+
 
 
